@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | الازدهار</title>
+    <!-- Bootstrap محلي والتنسيق الخاص بالموقع -->
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body class="login-page">
+    <!-- رأس الصفحة ورابط العودة إلى الرئيسية -->
+    <header class="login-header">
+        <a class="brand" href="index.html">
+            <img class="brand-logo" src="images/logo.png" alt="شعار الازدهار">
+            <span><strong>الازدهار</strong><small>للألمونيوم وPVC</small></span>
+        </a>
+        <a class="login-back" href="index.html">العودة للرئيسية ←</a>
+    </header>
+
+    <!-- صورة تعريفية ونموذج تسجيل الدخول في عمودين متجاوبين -->
+    <main class="login-shell row g-0">
+        <div class="login-showcase col-12 col-lg-6">
+            <div class="login-showcase-copy">
+                <h2>تفاصيل تصنع الفرق.</h2>
+                <p>مطابخ، نوافذ، أبواب وواجهات بتصاميم تناسب مساحتك.</p>
+            </div>
+        </div>
+        <div class="login-content col-12 col-lg-6">
+            <div class="login-card">
+                <h1>مرحبًا بك</h1>
+                <p class="login-intro">تسجيل الدخول</p>
+                <!-- نموذج محلي للمعاينة؛ لا يرسل كلمة المرور ولا يتحقق من الحساب -->
+                <form class="form" id="login-form" action="index.html" method="get">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input id="email" type="email" placeholder="example@email.com" required autocomplete="email" dir="ltr">
+
+                    <label for="password">كلمة المرور</label>
+                    <div class="password-field">
+                        <input id="password" type="password" placeholder="كلمة المرور" required autocomplete="off">
+                        <button type="button" id="toggle-password" aria-controls="password" aria-pressed="false">إظهار</button>
+                    </div>
+
+                    <!-- تذكر البريد اختياري، ولا يتم تخزين كلمة المرور -->
+                    <label class="remember-email">
+                        <input id="remember-email" type="checkbox"> تذكر البريد الإلكتروني
+                    </label>
+                    <input class="login-submit" type="submit" value="دخول للمعاينة">
+                    <p id="login-status" role="status" aria-live="polite"></p>
+                </form>
+                <p class="login-note">يرجى استخدام بيانات تجريبية.</p>
+                <div class="login-contact">للتواصل والاستفسار <a href="https://wa.me/cvacv?s=p" target="_blank" rel="noopener noreferrer">واتساب</a></div>
+            </div>
+        </div>
+    </main>
+    <footer class="login-rights">© 2026 شركة الازدهار للألمونيوم وPVC</footer>
+    <script src="script.js"></script>
+</body>
+</html>

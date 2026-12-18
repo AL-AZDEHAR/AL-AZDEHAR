@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+
+<!-- تحديد اللغة العربية واتجاه القراءة -->
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   الرئيسية | الازدهار
+  </title>
+<!-- ربط ملف التنسيق الخارجي المشترك -->
+<!-- Bootstrap 5 محلي: شبكة متجاوبة دون جافاسكربت -->
+<link href="bootstrap.min.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<!-- العودة إلى أعلى الصفحة عند التحديث فقط -->
+<script>
+    // تحديد ما إذا كان المستخدم أعاد تحميل الصفحة (Refresh)
+    const navigation = performance.getEntriesByType("navigation")[0];
+
+    if (navigation && navigation.type === "reload") {
+        // منع المتصفح من استرجاع مكان التمرير السابق
+        history.scrollRestoration = "manual";
+
+        // إزالة رابط القسم من العنوان حتى لا يعود المتصفح إليه
+        if (window.location.hash) {
+            history.replaceState(history.state, "",
+                window.location.pathname + window.location.search);
+        }
+
+        // العودة إلى الأعلى بعد اكتمال تحميل الصفحة والصور
+        window.addEventListener("load", function () {
+            window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        });
+    }
+</script>
+</head>
+<body>
+<!-- رأس الموقع: روابط داخلية تنقل إلى الأقسام بواسطة id -->
+
+<div class="cover" id="home"><div class="header">
+<div class="wrap bar"><div class="nav">
+<a class="active" href="#home">
+      الرئيسية
+     </a>
+<a class="navlink" href="#about">
+      من نحن
+     </a>
+<a class="navlink" href="#kitchen">
+      المطابخ
+     </a>
+<a class="navlink" href="#window">
+      النوافذ
+     </a>
+<a class="navlink" href="#door">
+      الأبواب
+     </a>
+
+<a class="navlink" href="#facade">
+      الواجهات
+     </a>
+
+
+</div>
+<a class="brand" href="#home">
+<img alt="شعار الازدهار" class="brand-logo" src="images/logo.png"/>
+<span>
+<b>
+       الازدهار
+      </b>
+<small>
+       للألمونيوم و PVC
+      </small>
+</span>
+</a>
+
+<div class="cover-actions"><a class="cover-quote" href="#contact">
+      طلب عرض سعر
+     </a><a aria-label="تسجيل الدخول" class="login-link" href="login.html" title="تسجيل الدخول"><img alt="تسجيل الدخول" src="images/user.png"/></a></div></div>
+</div><div class="hero">
+<div class="wrap">
+<div class="hero-text">
+<!-- اسم الشركة: يكتب مرة واحدة ثم يبقى المؤشر يومض -->
+<p class="eyebrow hero-company" aria-label="الازدهار للألمونيوم وPVC">
+  <span id="company-typing" aria-hidden="true">الازدهار للألمونيوم وPVC</span><span class="company-caret" aria-hidden="true"></span>
+</p>
+<h1>
+      نصنع التفاصيل.
+      <br/>
+      ونرتقي بالمساحات.
+     </h1>
+<p>
+      حلول للمطابخ والنوافذ والأبواب والواجهات تجمع بين جمال التصميم ودقة التنفيذ.
+     </p>
+<a class="btn" href="#kitchen">
+      استكشف منتجاتنا
+     </a>
+<a class="outline" href="#about">
+      تعرف علينا
+     </a>
+</div>
+</div>
+</div></div>
+
+
+
+<!-- من نحن: صور متداخلة وهوية بصرية وعناصر تعريفية مختصرة -->
+<section class="about-section" id="about">
+  <div class="wrap about-layout row align-items-center">
+    <div class="about-text col-12 col-lg-6">
+      <p class="about-kicker">من نحن <span></span> ABOUT US</p>
+      <h2>نحو تصاميم ترتقي<br><span>بكل مساحة.</span></h2>
+      <p class="about-lead">تتخصص الازدهار في تصميم وتصنيع المطابخ والنوافذ والأبواب والواجهات باستخدام الألمونيوم وPVC. نعتني بتناسق الخامات والألوان ودقة المقاسات، لنقدم حلولًا تستجيب لاحتياجات المساحات السكنية والتجارية وتجمع بين الأناقة والوظيفة.</p>
+      <div class="about-values">
+        <div><h3>تصميم مدروس</h3><p>اختيار التصميم والخامات والتشطيبات بما يلائم المساحة والاحتياجات.</p></div>
+        <div><h3>دقة في التنفيذ</h3><p>الاهتمام بالتفاصيل في مراحل القياس والتصنيع والتركيب.</p></div>
+      </div>
+      <a class="about-more" href="#kitchen">استكشف تصاميمنا <span>←</span></a>
+    </div>
+    <div class="about-visual col-12 col-lg-6">
+      <img class="about-main" src="images/kitchen2.jpg" alt="مطبخ بتصميم عصري">
+      <img class="about-inset" src="images/facade2.jpg" alt="نموذج واجهة زجاجية">
+      <div class="about-label">AL AZDEHAR <small>ALUMINUM &amp; PVC</small></div>
+    </div>
+  </div>
+  <!-- شريط يوضح مجالات الشركة الأربعة مع روابط مباشرة -->
+  <div class="wrap about-specialties">
+    <a href="#kitchen"><small>01</small> المطابخ <span>←</span></a>
+    <a href="#window"><small>02</small> النوافذ <span>←</span></a>
+    <a href="#door"><small>03</small> الأبواب <span>←</span></a>
+    <a href="#facade"><small>04</small> الواجهات <span>←</span></a>
+  </div>
+</section>
+<div class="wrap section work-section">
+<h2 class="typing-title">مراحل العمل</h2>
+<div class="work-viewport"><div class="work-track"><ol class="steps">
+<li><span class="step-number">01</span>
+     فهم احتياجات العميل
+    </li>
+<li><span class="step-number">02</span>
+     اختيار التصميم والمقاسات
+    </li>
+<li><span class="step-number">03</span>
+     التصنيع والتجهيز
+    </li>
+<li><span class="step-number">04</span>
+     التركيب والمراجعة
+    </li>
+</ol><ol aria-hidden="true" class="steps">
+<li><span class="step-number">01</span>
+     فهم احتياجات العميل
+    </li>
+<li><span class="step-number">02</span>
+     اختيار التصميم والمقاسات
+    </li>
+<li><span class="step-number">03</span>
+     التصنيع والتجهيز
+    </li>
+<li><span class="step-number">04</span>
+     التركيب والمراجعة
+    </li>
+</ol></div></div>
+</div>
+<!-- قسم المطابخ: أربع صور مع وصف مخفي يظهر عند المرور -->
+<div class="section collection" id="kitchen">
+
+<h2>
+    المطابخ
+   </h2>
+
+<div class="gallery row g-0">
+<!-- بطاقة المنتج 1: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/kitchen1.jpg" target="_blank">
+<img alt="مطبخ رمادي عصري" src="images/kitchen1.jpg"/>
+<div class="overlay">
+<h2>مطبخ رمادي عصري</h2>
+<p>خزائن رمادية بتصميم حرف U وسطح عمل أسود ومساحات تخزين متعددة.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 2: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/kitchen2.jpg" target="_blank">
+<img alt="مطبخ بيج فاخر" src="images/kitchen2.jpg"/>
+<div class="overlay">
+<h2>مطبخ بيج فاخر</h2>
+<p>خزائن لامعة ورفوف زجاجية بإضاءة ذهبية وأجهزة مدمجة.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 3: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/kitchen3.jpg" target="_blank">
+<img alt="تصميم مطبخ بالمقاسات" src="images/kitchen3.jpg"/>
+<div class="overlay">
+<h2>تصميم مطبخ بالمقاسات</h2>
+<p>مخطط توضيحي لتوزيع الخزائن والأجهزة وطاولة الجلوس مع المقاسات.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 4: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/kitchen4.jpg" target="_blank">
+<img alt="مطبخ بيج عملي" src="images/kitchen4.jpg"/>
+<div class="overlay">
+<h2>مطبخ بيج عملي</h2>
+<p>تصميم على شكل حرف L مع مقابض فضية وسطح فاتح وإضاءة أسفل الخزائن.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- قسم النوافذ: أربع صور مع وصف مخفي يظهر عند المرور -->
+<div class="section collection" id="window">
+
+<h2>
+    النوافذ
+   </h2>
+
+<div class="gallery row g-0">
+<!-- بطاقة المنتج 1: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/window1.jpg" target="_blank">
+<img alt="نافذة بتشطيب خشبي" src="images/window1.jpg"/>
+<div class="overlay">
+<h2>نافذة بتشطيب خشبي</h2>
+<p>نافذة زجاجية بإطار ذي مظهر خشبي ومقابض جانبية.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 2: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/window2.jpg" target="_blank">
+<img alt="نافذة بمصراعين وستارة" src="images/window2.jpg"/>
+<div class="overlay">
+<h2>نافذة بمصراعين وستارة</h2>
+<p>إطار بلون الخشب ومصراعان مع ستارة رول للتحكم في الضوء.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 3: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/window3.jpg" target="_blank">
+<img alt="نافذة مطبخ داكنة" src="images/window3.jpg"/>
+<div class="overlay">
+<h2>نافذة مطبخ داكنة</h2>
+<p>مصراعان بإطار داكن ومقابض فضية وجزء زجاجي سفلي.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 4: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/window4.jpg" target="_blank">
+<img alt="نافذة رمادية كلاسيكية" src="images/window4.jpg"/>
+<div class="overlay">
+<h2>نافذة رمادية كلاسيكية</h2>
+<p>مصراعان رماديان مع تقسيمات زجاجية ومقابض سوداء.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- قسم الأبواب: أربع صور مع وصف مخفي يظهر عند المرور -->
+<div class="section collection" id="door">
+
+<h2>
+    الأبواب
+   </h2>
+
+<div class="gallery row g-0">
+<!-- بطاقة المنتج 1: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/door1.jpg" target="_blank">
+<img alt="باب بزجاج مزخرف" src="images/door1.jpg"/>
+<div class="overlay">
+<h2>باب بزجاج مزخرف</h2>
+<p>إطار بتشطيب خشبي وزجاج مزخرف بنقوش نباتية.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 2: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/door2.jpg" target="_blank">
+<img alt="باب بزجاج مصنفر" src="images/door2.jpg"/>
+<div class="overlay">
+<h2>باب بزجاج مصنفر</h2>
+<p>إطار أسود وتقسيمات هندسية وزجاج مصنفر للخصوصية.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 3: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/door3.jpg" target="_blank">
+<img alt="باب أسود عصري" src="images/door3.jpg"/>
+<div class="overlay">
+<h2>باب أسود عصري</h2>
+<p>تصميم بخطوط أفقية وشريط زجاجي مائل ومقبض فضي.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 4: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/door4.jpg" target="_blank">
+<img alt="باب مزدوج بتشطيب خشبي" src="images/door4.jpg"/>
+<div class="overlay">
+<h2>باب مزدوج بتشطيب خشبي</h2>
+<p>مصراعان بتشطيب خشبي وخطوط أفقية ومقبض معدني.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- قسم الواجهات: أربع صور مع وصف مخفي يظهر عند المرور -->
+<div class="section collection" id="facade">
+
+<h2>
+    الواجهات
+   </h2>
+
+<div class="gallery row g-0">
+<!-- بطاقة المنتج 1: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/facade1.jpg" target="_blank">
+<img alt="واجهة زجاجية معاصرة" src="images/facade1.jpg"/>
+<div class="overlay">
+<h2>واجهة زجاجية معاصرة</h2>
+<p>ألواح رمادية ومساحات زجاجية رأسية وإضاءة خارجية.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 2: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/facade2.jpg" target="_blank">
+<img alt="واجهة زجاجية رأسية" src="images/facade2.jpg"/>
+<div class="overlay">
+<h2>واجهة زجاجية رأسية</h2>
+<p>زجاج واسع بإطارات سوداء ضمن واجهة حجرية.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 3: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/facade3.jpg" target="_blank">
+<img alt="واجهة مدخل زجاجي" src="images/facade3.jpg"/>
+<div class="overlay">
+<h2>واجهة مدخل زجاجي</h2>
+<p>مدخل مزدوج زجاجي بإطارات داكنة وألواح خارجية رمادية.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+<!-- بطاقة المنتج 4: الصورة والوصف الذي يظهر عند المرور -->
+<div class="product col-12 col-md-6 col-lg-3">
+<a class="photo" href="images/facade4.jpg" target="_blank">
+<img alt="واجهة زجاجية داخلية" src="images/facade4.jpg"/>
+<div class="overlay">
+<h2>واجهة زجاجية داخلية</h2>
+<p>أبواب زجاجية واسعة تفصل مساحة المعيشة عن المساحة المجاورة.</p>
+<span>
+        عرض الصورة بالحجم الكامل
+       </span>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- قسم الشركات التي نتعامل معها -->
+<section class="partners-section" id="partners">
+ <div class="wrap">
+  <h2>الشركات التي نتعامل معها</h2>
+  <div class="partners-grid row g-3">
+   <div class="partner-card col-12 col-sm-6 col-lg-4"><strong>آفاق التطوير للألمنيوم و PVC</strong></div>
+   <div class="partner-card col-12 col-sm-6 col-lg-4"><strong>هولي ون</strong></div>
+   <div class="partner-card col-12 col-sm-6 col-lg-4"><strong>فورس ون</strong></div>
+   <div class="partner-card col-12 col-sm-6 col-lg-4"><strong>كومبن</strong></div>
+   <div class="partner-card col-12 col-sm-6 col-lg-4"><strong>LP</strong></div>
+   <div class="partner-card col-12 col-sm-6 col-lg-4"><strong>بولي ون</strong></div>
+
+              </div>
+ </div>
+</section>
+<div class="wrap section" id="contact">
+<p class="eyebrow">CONTACT</p>
+<h2>
+    طلب عرض سعر
+   </h2>
+<!-- نموذج تدريبي دون خادم أو إرسال بيانات -->
+<form class="form" id="quote-form">
+<p>
+     احفظ تفاصيل مشروعك على جهازك أو تواصل معنا عبر واتساب.
+    </p>
+<label for="name">
+     الاسم
+    </label>
+<input id="name" placeholder="الاسم الكامل" type="text" required maxlength="100"/>
+<label for="phone">
+     الهاتف
+    </label>
+<input id="phone" placeholder="رقم الهاتف" type="tel" required maxlength="30"/>
+<label for="type">
+     القسم
+    </label>
+<select id="type">
+<option>
+      المطابخ
+     </option>
+<option>
+      النوافذ
+     </option>
+<option>
+      الأبواب
+     </option>
+<option>
+      الواجهات
+     </option>
+</select>
+<label for="msg">
+     التفاصيل
+    </label>
+<textarea id="msg" placeholder="المقاسات والتصميم المطلوب" rows="5" maxlength="2000"></textarea>
+<!-- حفظ المسودة في Local Storage أو حذفها من المتصفح -->
+<div class="draft-actions">
+  <button class="btn" type="submit">حفظ المسودة</button>
+  <button class="draft-clear" type="reset">مسح البيانات</button>
+  <a class="quote-whatsapp" href="https://wa.me/cvacv?s=p" target="_blank" rel="noopener noreferrer">تواصل عبر واتساب</a>
+</div>
+<p id="draft-status" role="status" aria-live="polite"></p>
+</form>
+</div>
+<!-- تذييل الموقع: شعار في المنتصف وأربعة أعمدة باستخدام Flexbox -->
+<footer class="site-footer">
+  <div class="footer-panel">
+    <!-- شعار الشركة ورابط العودة إلى أعلى الصفحة -->
+    <a class="footer-brand" href="#home">
+      <img src="images/logo.png" alt="شعار الازدهار">
+      <span><strong>الازدهار</strong><small>للألمونيوم و PVC</small></span>
+    </a>
+    <div class="footer-columns row g-3">
+      <div class="footer-column col-6 col-lg-3">
+        <h3>الشركة</h3>
+        <a href="#about">من نحن</a>
+        <a href="#home">الرئيسية</a>
+        <a href="#contact">طلب عرض سعر</a>
+        <a href="login.html">تسجيل الدخول</a>
+      </div>
+      <div class="footer-column col-6 col-lg-3">
+        <h3>البلدان</h3>
+        <span>تركيا</span>
+        <span>ألمانيا</span>
+        <span>إيطاليا</span>
+      </div>
+      <div class="footer-column col-6 col-lg-3">
+        <h3>تابعنا</h3>
+        <!-- رابط واتساب الرسمي الذي قدمه صاحب الموقع -->
+        <span>Facebook</span>
+        <span>Instagram</span>
+        <a href="https://wa.me/cvacv?s=p" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <div class="footer-column col-6 col-lg-3">
+        <h3>منتجاتنا</h3>
+        <a href="#kitchen">المطابخ</a>
+        <a href="#window">النوافذ</a>
+        <a href="#door">الأبواب</a>
+        <a href="#facade">الواجهات</a>
+      </div>
+    </div>
+    <!-- خط فاصل وحقوق النشر -->
+    <div class="footer-rights">© 2026 شركة الازدهار للألمونيوم و PVC. جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+<!-- ملف JavaScript لحفظ المسودة والتحكم في عرض الصور -->
+<script src="script.js"></script>
+</body>
+</html>
